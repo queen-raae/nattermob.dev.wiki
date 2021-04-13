@@ -1,0 +1,1 @@
+We stream every Friday, and by that Friday we should have next Friday's topic decided and stream scheduled.
