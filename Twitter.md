@@ -6,9 +6,9 @@ The template below can be copied into [Chirr App](https://getchirrapp.com/) to a
 
 ### Template
 
-🔴 🍻 Intro
+🔴 🍻 \<Intro>
 
-🎯 \<Goal of the stream(s)\>
+🎯 \<Goal of the stream(s)>
 
 Voyage deets ⬇️
 
@@ -17,13 +17,13 @@ Voyage deets ⬇️
 Bring your questions,
 and favorite ☕ 🥛 🍺 🍷
 
-🗓️ Friday, \<date\>
-⏰ 20:00 (CEST) / 11:00 am (PDT)
-🔖 @GatsbyJS Deep Dive
+🗓️ Friday, \<date>  
+⏰ 20:00 (CEST) / 11:00 am (PDT)  
+🔖 @GatsbyJS Deep Dive  
 
-🎯 \<Goal of the stream, session number if needed \>
+🎯 \<Goal of the stream, session number if needed >
 
-\<You Tube Link\>
+\<You Tube Link>
 
 [...]
 
