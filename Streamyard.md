@@ -10,7 +10,7 @@ Should be done a week and a half before going live, so viewers always see two sc
   - Select both YouTube and Periscope
   - Fill in title and description, see template below
   - Select "Schedule for later"
-  - Upload the thumbnail, see below
+  - Upload the [thumbnail](https://www.dropbox.com/s/jzwcv2gxp0f0psm/Gatsby%20Deep%20Dives%20Thumbnail.png?dl=0)
   - Scheduled start time should be
     - Summertime: 8PM (GMT+2 / Norway) or 7PM (GMT+1 / UK)
     - Wintertime: 8PM (GMT+1 / Norway) or 7PM (GMT+0 / UK)
@@ -48,7 +48,3 @@ https://github.com/raae/nattermob.dev/issues/\<issue number\>
 Join the discussion:
 https://github.com/raae/nattermob.dev/discussions
 We would love your input and feedback!
-
-### Thumbnail
-
-[[https://www.dropbox.com/s/jzwcv2gxp0f0psm/Gatsby%20Deep%20Dives%20Thumbnail.png?dl=0|alt=Thumbnail]]
