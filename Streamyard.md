@@ -20,9 +20,11 @@ Should be done a week and a half before going live, so viewers always see two sc
   - Copy the sharable url by selecting share
   - Select the "Edit" option under the kebab menu
   - Select periscope title
+  - Change Gatsby Deep Dives to @GatsbyJS Deep Dives
   - Add "➽ Better quality and conversation on YouTube \<YT link from above/>" to the end
 
 ### Title Templates
+If you weave #Nattermob into the goal, then remove from the end.
 
 🔴🍻 \<Goal of stream or "To be decided"\> · Gatsby Deep Dive · #Nattermob
 
@@ -33,11 +35,12 @@ Should be done a week and a half before going live, so viewers always see two sc
 Part of "Gatsby Deep Dives with Queen Raae and the Nattermob Pirates"
 https://youtube.com/playlist?list=PL9W-8hhRoLoN7axEFJQ17rJvk2KTiM2GP
 
-Host Fabio · @FabioRosado\_ · fabiorosado.dev
-Pirate Scott · @spences10 · scottspence.com
-Pirate Paul · @PaulieScanlon · paulie.dev
-Pirate Rich · @studio_hungry · richardhaines.dev
-Queen Raae · @raae · raae.codes
+Host Fabio · @FabioRosado\_ · fabiorosado.dev  
+Pirate Scott · @spences10 · scottspence.com  
+Pirate Paul · @PaulieScanlon · paulie.dev  
+Pirate Rich · @studio_hungry · richardhaines.dev  
+Pirate Ola · @OlaHolstVea · olavea.com 
+Queen Raae · @raae · raae.codes  
 
 The code on Github:
 https://github.com/raae/nattermob.dev
