@@ -39,7 +39,7 @@ Host Fabio · @FabioRosado\_ · fabiorosado.dev
 Pirate Scott · @spences10 · scottspence.com  
 Pirate Paul · @PaulieScanlon · paulie.dev  
 Pirate Rich · @studio_hungry · richardhaines.dev  
-Pirate Ola · @OlaHolstVea · olavea.com 
+Pirate Ola · @OlaHolstVea · olavea.com  
 Queen Raae · @raae · raae.codes  
 
 The code on Github:
