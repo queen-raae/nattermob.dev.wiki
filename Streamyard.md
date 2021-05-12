@@ -53,7 +53,7 @@ Tonights issue:
 https://github.com/raae/nattermob.dev/issues/17
 
 Join the discussion:  
-https://github.com/raae/nattermob.dev/discussions
+https://github.com/raae/nattermob.dev/discussions  
 We would love your input and feedback!
 
 Sign up for the newsletter:  
