@@ -31,7 +31,8 @@ If you weave #Nattermob into the goal, then remove from the end.
 ### Description Template
 
 \<A little more about the goal, see corresponding issue\>  
-or "We have not decided what to make yet, if there is something specific you would like us to explore. Head on over to the discussions (https://github.com/raae/nattermob.dev/discussions) and add it!  
+or  
+We have not decided what to make yet, if there is something specific you would like us to explore. Head on over to the discussions (https://github.com/raae/nattermob.dev/discussions) and add it!  
 
 `---`
 
