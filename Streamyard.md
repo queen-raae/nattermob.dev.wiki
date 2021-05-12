@@ -26,7 +26,7 @@ Should be done a week and a half before going live, so viewers always see two sc
 ### Title Templates
 If you weave #Nattermob into the goal, then remove from the end.
 
-🔴🍻 \<Goal of stream or "To be decided"\> · Gatsby Deep Dive · #Nattermob
+🔴🍻 \<Goal of stream or "What would you like to see us add to the #Nattermob site?"\> · #GatsbyJS Deep Dive
 
 ### Description Template
 
