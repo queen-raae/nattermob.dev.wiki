@@ -30,24 +30,30 @@ If you weave #Nattermob into the goal, then remove from the end.
 
 ### Description Template
 
-\<A little more about the goal, see corresponding issue\>
+\<A little more about the goal, see corresponding issue\> or "We have not decided what to make yet, if there is something specific you would like us to explore. Head on over to the discussions (https://github.com/raae/nattermob.dev/discussions) and add it!
 
-Part of "Gatsby Deep Dives with Queen Raae and the Nattermob Pirates"
+---
+
+Pirate Paul · @PaulieScanlon · paulie.dev
+Pirate Ola · @OlaHolstVea · olavea.com
+Queen Raae · @raae · raae.codes
+
+--- 
+
+Part of "Gatsby Deep Dives with Queen Raae and the Nattermob Pirates":
 https://youtube.com/playlist?list=PL9W-8hhRoLoN7axEFJQ17rJvk2KTiM2GP
 
-Host Fabio · @FabioRosado\_ · fabiorosado.dev  
-Pirate Scott · @spences10 · scottspence.com  
-Pirate Paul · @PaulieScanlon · paulie.dev  
-Pirate Rich · @studio_hungry · richardhaines.dev  
-Pirate Ola · @OlaHolstVea · olavea.com  
-Queen Raae · @raae · raae.codes  
+---
 
 The code on Github:
 https://github.com/raae/nattermob.dev
 
 Tonights issue:
-https://github.com/raae/nattermob.dev/issues/\<issue number\>
+https://github.com/raae/nattermob.dev/issues/17
 
 Join the discussion:
 https://github.com/raae/nattermob.dev/discussions
 We would love your input and feedback!
+
+Sign up for the newsletter:
+https://lillylabs.ck.page/f728bde07b
