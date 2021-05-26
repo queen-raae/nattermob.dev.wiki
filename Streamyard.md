@@ -31,7 +31,7 @@ or
 
 🔴🍻 What would you like to see us add to the #Nattermob site?" · #GatsbyJS Deep Dive
 
-### Description Intro Template
+### Description Template
 
 The description from [the schedule (Google Sheet)](https://docs.google.com/spreadsheets/d/1oMGFZy8q8H6kcjaw46E9hG9o4VGwYZQf-iIiOoMohbg/edit?usp=sharing).
 
