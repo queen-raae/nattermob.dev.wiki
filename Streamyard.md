@@ -24,21 +24,28 @@ Should be done a week and a half before going live, so viewers always see two sc
   - Add "➽ Better quality and conversation on YouTube \<YT link from above/>" to the end
 
 ### Title Templates
-If you weave #Nattermob into the goal, then remove from the end.
 
-🔴🍻 \<Goal of stream or "What would you like to see us add to the #Nattermob site?"\> · #GatsbyJS Deep Dive
+The title from [the schedule (Google Sheet)](https://docs.google.com/spreadsheets/d/1oMGFZy8q8H6kcjaw46E9hG9o4VGwYZQf-iIiOoMohbg/edit?usp=sharing).
 
-### Description Template
+or
 
-\<A little more about the goal, see corresponding issue\>  
-or  
-We have not decided what to make yet, if there is something specific you would like us to explore. Head on over to the discussions (https://github.com/raae/nattermob.dev/discussions) and add it!  
+🔴🍻 What would you like to see us add to the #Nattermob site?" · #GatsbyJS Deep Dive
+
+### Description Intro Template
+
+The description from [the schedule (Google Sheet)](https://docs.google.com/spreadsheets/d/1oMGFZy8q8H6kcjaw46E9hG9o4VGwYZQf-iIiOoMohbg/edit?usp=sharing).
+
+or
+
+We have not decided what to make yet, if there is something specific you would like us to explore. Head on over to the discussions (https://github.com/raae/nattermob.dev/discussions) and add it!
 
 `---`
 
-Pirate Paul · @PaulieScanlon · paulie.dev  
-Pirate Ola · @OlaHolstVea · olavea.com  
-Queen Raae · @raae · raae.codes  
+Pirate <guest> · @<@guest> · <http://guest.dev>
+Pirate Paul · @PaulieScanlon · http://paulie.dev
+Pirate Ola · @OlaHolstVea · https://olavea.gtsb.io/ook/
+Pirate Agatha · @ja_gatka · https://twitter.com/ja_gatka
+Queen Raae · @raae · http://raae.codes
 
 `--- `
 
@@ -49,9 +56,6 @@ https://youtube.com/playlist?list=PL9W-8hhRoLoN7axEFJQ17rJvk2KTiM2GP
 
 The code on Github:  
 https://github.com/raae/nattermob.dev
-
-Tonights issue:  
-https://github.com/raae/nattermob.dev/issues/17
 
 Join the discussion:  
 https://github.com/raae/nattermob.dev/discussions  
