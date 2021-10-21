@@ -2,33 +2,25 @@
 
 ## Wednesday Tweet
 
-The template below can be copied into [Chirr App](https://getchirrapp.com/) to automagically make a thread. Feel free to play around with it.
+- Tweet with info about the stream
+- When time make a CREW info-graphic - tag the crew
 
 ### Template
 
-🔴 🍻 \<Intro>
+🚨 🏴‍☠️ `add topic` tomorrow's @GatsbyJS Deep Dives with Queen Raae and the #nattermob Pirates 🦜
 
-🎯 \<Goal of the stream(s)>
+`add info about guest if needed`
 
 Voyage deets ⬇️
 
 [...]
 
-Bring your questions,
+It will be fun; it will be informal!
+You might even learn a thing or two...
+
+As always, bring your questions,
 and favorite ☕ 🥛 🍺 🍷
 
-🗓️ Friday, \<date>  
-⏰ 20:00 (CEST) / 11:00 am (PDT)  
-🔖 @GatsbyJS Deep Dive  
-
-🎯 \<Goal of the stream, session number if needed >
-
-\<You Tube Link>
-
-[...]
-
-The pirates: @FabioRosado\_, @PaulieScanlon, @studio_hungry and @spences10
-
-Something you would like us to cover on future streams? Suggest topics/features on Github ⬇️
-
-https://github.com/raae/nattermob.dev/discussions
+🗓 Every Thursday  
+🕰 20:00 (CEST) / 11:00 am (PDT)  
+🔖 `add topic`  
