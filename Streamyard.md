@@ -15,12 +15,12 @@ Should be done a week and a half before going live, so viewers always see two sc
     - Summertime: 8PM (GMT+2 / Norway) or 7PM (GMT+1 / UK)
     - Wintertime: 8PM (GMT+1 / Norway) or 7PM (GMT+0 / UK)
   - "Create broadcast"
-- Add YouTube link to Periscope title
+- Add YouTube link to Twitter title
   - Select the "View on YouTube" option under the kebab menu
-  - Copy the sharable url by selecting share
+  - Copy the sharable url by selecting "share"
   - Select the "Edit" option under the kebab menu
-  - Select periscope title
-  - Change Gatsby Deep Dives to @GatsbyJS Deep Dives
+  - Select the twitter title
+  - Change #GatsbyJS Deep Dive to @GatsbyJS Deep Dive
   - Add "➽ Better quality and conversation on YouTube \<YT link from above/>" to the end
 
 ### Title Templates
