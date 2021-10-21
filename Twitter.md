@@ -1,5 +1,10 @@
 # Twitter SOP
 
+@PaulieScanlon    
+@OlaHolstVea  
+@raae  
+@ja_gatka  
+
 ## Wednesday Tweet
 
 - Tweet with info about the stream
