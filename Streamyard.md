@@ -7,10 +7,10 @@ Should be done a week and a half before going live, so viewers always see two sc
 - Go to [Streamyard](https://streamyard.com/) and log in if necessary
   - Magic code is sent to streamyard@lillylabs.no. Ask @raae to be added to the group.
 - Create a new broadcast
-  - Select both YouTube and Periscope
+  - Select both YouTube and Twitter
   - Fill in title and description, see template below
   - Select "Schedule for later"
-  - Upload the [thumbnail](https://www.dropbox.com/s/jzwcv2gxp0f0psm/Gatsby%20Deep%20Dives%20Thumbnail.png?dl=0)
+  - Upload the [thumbnail](https://www.dropbox.com/s/tgh1jkk1ycb9xf6/Gatsby%20Deep%20Dives%20Generic%20Thumbnail.png?dl=0)
   - Scheduled start time should be
     - Summertime: 8PM (GMT+2 / Norway) or 7PM (GMT+1 / UK)
     - Wintertime: 8PM (GMT+1 / Norway) or 7PM (GMT+0 / UK)
@@ -29,7 +29,7 @@ The title from [the schedule (Google Sheet)](https://docs.google.com/spreadsheet
 
 or
 
-🔴🍻 What would you like to see us add to the #Nattermob site?" · #GatsbyJS Deep Dive
+🔴🍻 What would you like to see covered? · #GatsbyJS Deep Dive
 
 ### Description Template
 
