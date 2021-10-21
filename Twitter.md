@@ -15,11 +15,12 @@ Voyage deets ⬇️
 
 [...]
 
-It will be fun; it will be informal!
-You might even learn a thing or two...
+It will be fun; 
+it will be informal!  
+You might even learn a thing or two...  
 
-As always, bring your questions,
-and favorite ☕ 🥛 🍺 🍷
+As always, bring your questions,  
+and favorite ☕ 🥛 🍺 🍷  
 
 🗓 Every Thursday  
 🕰 20:00 (CEST) / 11:00 am (PDT)  
