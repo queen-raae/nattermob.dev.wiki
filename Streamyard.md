@@ -29,7 +29,7 @@ The title from [the schedule (Google Sheet)](https://docs.google.com/spreadsheet
 
 or
 
-🔴🍻 What would you like to see covered? · #GatsbyJS Deep Dive
+🔴 🏴‍☠️ What would you like to see us cover? · #GatsbyJS Deep Dive
 
 ### Description Template
 
